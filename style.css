@@ -1,0 +1,484 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+.container{
+    height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.nav1{
+    width: 100%;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+}
+
+.nav1 h3{
+    font-size: 14px;
+    font-family: sans-serif;
+}
+
+.nav2{
+    display: flex;
+    justify-content: flex-end;
+
+}
+
+.nav2 ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding-right: 40px;
+    padding-top: 8px;
+}
+
+.nav2 ul li a {
+    color: black;
+    font-size: 12px;
+}
+
+a{
+    text-decoration: none;
+}
+
+.nav3{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+.nav3 img{
+    height: 40px;
+}
+
+.nav3 ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav3 .search-box{
+    width: 200px;
+    background-color: #dadada;
+    padding: 5px 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.right{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.right ul li a{
+    color: black;
+    font-size: 15px;
+}
+
+
+.dark{
+    font-weight: 700;
+}
+
+.nav4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 500;
+    background-color: #ECEFF1;
+    padding: 10px;
+}
+
+.hero-section{
+    background-image: url(./Assets/hero-bg.jpg);
+    width: 100%;
+    background-size: 100% 100%;
+    height: 600px;
+    position: relative;
+}
+
+.hero-section h2{
+    background-color: white;
+    position: absolute;
+    bottom: 22%;
+    left: 8%;
+}
+
+.hero-section p{
+    background-color: white;
+    position: absolute;
+    bottom: 18%;
+    left: 8%;
+    font-size: 15px;
+}
+
+.hero-section .hero-buttons{
+    position: absolute;
+    left: 8%;
+    bottom: 10%;
+}
+
+.hero-buttons button{
+    font-size: 15px;
+    font-weight: 600;
+    padding: 5px 15px;
+}
+
+.size-container{
+        margin-bottom: 50px;
+}
+
+.size-container h4{
+    display: flex;
+    justify-content: center;
+    padding: 40px 10px;
+    font-size: 15px;
+    font-weight: 400;
+    padding-bottom: 15px;
+}
+
+.sizes{
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+}
+
+.sizes img{
+    height: 50px;
+    width: 50px;
+}
+
+.card-section{
+    display: flex;
+    width: 90%;
+    margin: 10px auto;
+    gap: 20px;
+}
+
+.card{
+    width: 298px;
+    border: 2px solid transparent;
+}
+
+.card img{
+    /* height: 90%; */
+    width: 100%;
+}
+
+.link-container {
+    width: 100%;
+    height: 50px;
+    padding-top: 15px;
+}
+
+.link-container a{
+    color: black;
+    font-weight: 700;
+    border-bottom: 2px solid black;
+    padding-bottom: 7px;
+    margin: 0 0 10px 10px;
+}
+
+.card:hover{
+    border: 2px solid black;
+}
+
+.shoes-section{
+    width: 90%;
+    margin: 20px auto;
+    position: relative;
+}
+
+.shoes-display{
+    overflow-x: auto;
+    margin-left: 0;
+    width: 100%;
+}
+
+.s-card{
+    width: 298px;
+    border: 2px solid transparent;
+}
+
+.s-card:hover{
+    border: 2px solid black;
+}
+
+.s-card img{
+    width: 295px;
+}
+
+.s-content{
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.price,.red{
+    color: red;
+}
+
+.og-price, .performance{
+    color: gray;
+}
+
+.performance{
+    margin-top: 10px;
+}
+
+.buttons button{
+    padding: 6px 8px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.buttons button:first-of-type{
+    background-color: black;
+    color: white;
+}
+
+.l-arrow, .r-arrow{
+    height: 70px;
+    width: 50px;
+    background-color: white;
+    border: 1px solid black;
+    position: absolute;
+    z-index: 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.l-arrow{
+    top: 40%;
+    left: -1%;
+}
+
+.r-arrow{
+    top: 40%;
+    right: -1%;
+}
+
+.video {
+    width: 100%;
+    margin-top: 40px;
+    position: relative;
+}
+
+.video video{
+    width: 100%;
+}
+
+.video h2{
+    background-color: white;
+    position: absolute;
+    bottom: 22%;
+    left: 8%;
+}
+
+.video  p{
+    background-color: white;
+    position: absolute;
+    bottom: 18%;
+    left: 8%;
+    font-size: 15px;
+}
+
+.video .hero-buttons{
+    position: absolute;
+    left: 8%;
+    bottom: 10%;
+}
+
+.sports ::-webkit-scrollbar, .shoes-display::-webkit-scrollbar{
+    display: none;
+}
+
+.sports h2{
+    margin: 35px 20px;
+    text-transform: uppercase;
+}
+
+.sports .s-card-section{
+    display: flex;
+    
+}
+
+.sports img{
+    width: 295px;
+}
+
+.offer{
+    position: relative;
+    background-image: url(./Assets/sales-launch-bg.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    height: 600px;
+}
+
+.offer h2{
+    background-color: white;
+    position: absolute;
+    bottom: 25%;
+    left: 8%;
+}
+
+.offer p{
+    background-color: white;
+    position: absolute;
+    bottom: 21%;
+    left: 8%;
+    font-size: 15px;
+}
+
+.offer .lower{
+    bottom: 17%;
+}
+
+.offer .hero-buttons{
+    position: absolute;
+    left: 8%;
+    bottom: 10%;
+}
+
+.about{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 35px 350px;
+    background-color: black;
+    color: white;
+    padding-bottom: 100px;
+}
+
+.about h2{
+    text-align: center;
+}
+
+.about p{
+    margin-top: 25px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 27px;
+}
+
+.about img{
+    margin-top: 30px;
+    width: 80px;
+}
+
+.join-us{
+    padding: 40px 0;
+    color: white;
+    font-size: 16px;
+    text-transform: uppercase;
+    background-color: #007BC6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.join-us button{
+    border: 2px solid black;
+    font-weight: 600;
+    padding: 6px 8px ;
+}
+
+.sub-footer1{
+    height: 500px;
+    padding: 25px  200px 25px 200px;
+    display: flex;
+    background-color: black;
+    color: white;
+    gap: 60px;
+}
+
+
+.sub-footer1 h3{
+    font-weight: 600;
+    font-size: 18px;
+    padding-bottom: 22px;
+}
+
+.sub-footer1 a{
+    color: white;
+}
+
+.sub-footer1 li{
+    line-height: 35px;
+    font-size: small;
+}
+
+.sub-footer1 ul{
+    list-style: none;
+}
+
+.sub-footer1 i{
+    width: 20px;
+    height: 20px;
+}
+
+.insta-icon{
+    font-size: xx-large;
+}
+
+.first-hr{
+    color: gray;
+    height: 1px;
+}
+
+.sub-footer2{
+    padding: 25px 0;
+    display: flex;
+    flex-direction: column;
+    /* height: 150px; */
+    background-color: black;
+}
+
+.sub-footer2 .top{
+    display: flex;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.sub-footer2 a {
+    color: white;
+}
+
+.sub-footer2 hr{
+    display: block;
+    color: white;
+    height: 15px;
+}
+
+.sub-footer2 .bottom{
+    text-align: center;
+    padding-top: 20px;
+}
+
+.sub-footer2 h4{
+    color: white;
+    font-size: 12px;
+}
